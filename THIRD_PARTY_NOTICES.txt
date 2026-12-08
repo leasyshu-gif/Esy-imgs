@@ -1,0 +1,15 @@
+Esy-Imgs — Third-party notices
+
+This application includes AndroidX (including Jetpack Compose), Kotlin standard library and kotlinx.coroutines components licensed under the Apache License, Version 2.0. AndroidX graphics-path includes code derived from Skia under its BSD license.
+
+AndroidX: Copyright The Android Open Source Project / Android Open Source Project contributors.
+https://android.googlesource.com/platform/frameworks/support/
+Kotlin: Copyright JetBrains s.r.o. and Kotlin Programming Language contributors.
+https://github.com/JetBrains/kotlin
+kotlinx.coroutines: Copyright JetBrains s.r.o. and contributors.
+https://github.com/Kotlin/kotlinx.coroutines
+Skia: Copyright Google LLC and contributors. See licenses/Skia-BSD.txt.
+https://skia.googlesource.com/skia/
+
+License copies: licenses/Apache-2.0.txt and licenses/Skia-BSD.txt.
+Third-party licenses do not grant rights to use Esy-Imgs branding or impersonate its publisher.

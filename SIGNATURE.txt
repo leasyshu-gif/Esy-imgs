@@ -1,0 +1,2 @@
+Signer #1 certificate DN: CN=Esy-Imgs, OU=Local App, O=Sisi
+Signer #1 certificate SHA-256 digest: 0781d8933164a17590af561434e58d20e71cd0990b9426225119ee38ac5c3120
